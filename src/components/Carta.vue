@@ -1,6 +1,6 @@
 <script setup>
 import { ref, computed } from "vue";
-import { productos } from "../data/productos";
+import { productos } from "../data/productos.js";
 import Producto from "./Producto.vue";
 
 const categorias = ["todos", "bebidas", "dulces", "salados"];
