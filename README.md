@@ -8,9 +8,9 @@ Learn more about IDE Support for Vue in the [Vue Docs Scaling up Guide](https://
 
 Página principal de una cafetería de barrio desarrollada con **Vue 3** (Vite) y **Bootstrap 5**. Muestra la carta de productos, el horario y la ubicación del local. Incluye navbar fija colapsable, carrusel de presentación, tarjetas de productos generadas con `v-for` desde un array, tabla de horarios con `table-striped` y sección de contacto con mapa incrustado.
 
-**Autor/a:** [Tu Nombre y Apellidos]
-**Asignatura:** [Nombre de la asignatura]
-**Curso:** [Curso académico]
+**Autor/a:** Mari Paz Sanz Nadal
+**Asignatura:** Diseño de interfaces
+**Curso:** DAW
 **Código del ejercicio:** BS-V1
 
 ---
